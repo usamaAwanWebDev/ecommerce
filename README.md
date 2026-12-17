@@ -1,3 +1,4 @@
+```text
 PROJECT: E-Commerce Store (PHP + MySQL + Bootstrap)
 STATUS: In Progress
 
@@ -165,5 +166,6 @@ SETUP STEPS
 4. Place project folder inside htdocs/ (XAMPP) or www/ (WAMP)
 5. Update DB credentials in both Config.php files if needed
 6. Open http://localhost/ecommerce-project/admin/form/login.php
+```
 7. Login with admin credentials stored in admin table
 8. Access storefront at http://localhost/ecommerce-project/user/index.php
