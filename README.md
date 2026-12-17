@@ -1,7 +1,7 @@
 
 PROJECT: E-Commerce Store (PHP + MySQL + Bootstrap)
 STATUS: In Progress
-
+```text
 =====================================================
 FOLDER STRUCTURE
 =====================================================
@@ -37,7 +37,7 @@ ecommerce-project/
 =====================================================
 FILE DETAILS
 =====================================================
-
+```
 admin/form/login.php
 - Admin login form (HTML + Bootstrap 5)
 - Fields: username, password
@@ -92,11 +92,11 @@ user/eshop.png
 
 style.css
 - Custom CSS: .tableHead { background: black; color: white; }
-
+```text
 =====================================================
 DATABASE DETAILS
 =====================================================
-
+```
 Database name: ecommerce
 
 Table 1: admin
@@ -109,11 +109,11 @@ Table 2: tblproduct
 - PPrice (VARCHAR) - product price
 - PImage (VARCHAR) - image path e.g. Uploadimage/laptop.jpg
 - PCategory (VARCHAR) - Home / Laptop / Bag / Mobile
-
+```text
 =====================================================
 APPLICATION FLOW
 =====================================================
-
+```
 ADMIN FLOW:
 login.php → login1.php → session set → mystore.php
 mystore.php → product/index.php (upload + list products)
@@ -124,22 +124,22 @@ user/index.php → includes header.php
               → includes Config.php
               → queries tblproduct
               → displays product cards
-
+```text
 =====================================================
 TECH STACK
 =====================================================
-
+```
 Backend: PHP (procedural, mysqli)
 Database: MySQL (database: ecommerce)
 Frontend: HTML5, Bootstrap 5.3.8 (CDN), Font Awesome 7.3.0 (CDN)
 Server: XAMPP / WAMP (localhost)
 Auth: PHP Sessions ($_SESSION['admin'])
 File Upload: move_uploaded_file() → Uploadimage/
-
+```text
 =====================================================
 PROJECT SUMMARY
 =====================================================
-
+```
 A simple PHP + MySQL e-commerce project with:
 - Admin authentication (login/logout via session)
 - Admin dashboard to manage products
@@ -155,11 +155,11 @@ IN PROGRESS / PLACEHOLDERS:
 - Category filtering (links are empty)
 - Delete product button (column exists, no action)
 - Admin link on user side points to ../admin/mystore.php
-
+```text
 =====================================================
 SETUP STEPS
 =====================================================
-
+```
 1. Install XAMPP/WAMP, start Apache + MySQL
 2. Create database "ecommerce" in phpMyAdmin
 3. Create tables "admin" and "tblproduct"
