@@ -6,7 +6,7 @@ STATUS: In Progress
 FOLDER STRUCTURE
 =====================================================
 
-ecommerce-project/
+ecommerce/
 │
 ├── admin/
 │   ├── form/
@@ -165,6 +165,6 @@ SETUP STEPS
 3. Create tables "admin" and "tblproduct"
 4. Place project folder inside htdocs/ (XAMPP) or www/ (WAMP)
 5. Update DB credentials in both Config.php files if needed
-6. Open http://localhost/ecommerce-project/admin/form/login.php
+6. Open http://localhost/ecommerce/admin/form/login.php
 7. Login with admin credentials stored in admin table
 8. Access storefront at http://localhost/ecommerce-project/user/index.php
