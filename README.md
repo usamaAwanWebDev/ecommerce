@@ -167,4 +167,4 @@ SETUP STEPS
 5. Update DB credentials in both Config.php files if needed
 6. Open http://localhost/ecommerce/admin/form/login.php
 7. Login with admin credentials stored in admin table
-8. Access storefront at http://localhost/ecommerce-project/user/index.php
+8. Access storefront at http://localhost/ecommerce/user/index.php
